@@ -18,7 +18,11 @@ social: true  # includes social icons at the bottom of the page
 carousels:
   - images: 
     - image: assets/img/image_slider/poronet.jpg
+      link: https://doi.org/10.1021/acs.jctc.6c00100
+      title: Read the PoroNet paper in JCTC
     - image: assets/img/image_slider/graspa.jpg
+      link: https://doi.org/10.1021/acs.jctc.4c01058
+      title: Read the gRASPA paper in JCTC
     - image: assets/img/image_slider/holiday-gathering.jpg
     - image: assets/img/image_slider/2025_aiche.jpg
     - image: assets/img/image_slider/2025_CBE_symposium.jpg
