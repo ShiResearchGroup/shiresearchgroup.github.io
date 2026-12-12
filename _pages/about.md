@@ -17,6 +17,9 @@ social: true  # includes social icons at the bottom of the page
 
 carousels:
   - images: 
+    - image: assets/img/image_slider/mgr.jpg
+      link: https://github.com/mofography/mofography
+      title: Explore Mofography on GitHub
     - image: assets/img/image_slider/poronet.jpg
       link: https://doi.org/10.1021/acs.jctc.6c00100
       title: Read the PoroNet paper in JCTC
