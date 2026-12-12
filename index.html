@@ -142,13 +142,15 @@
         
           <input class="carousel__activator" type="radio" name="carousel0" id="0f">
         
+          <input class="carousel__activator" type="radio" name="carousel0" id="0g">
+        
         
           
           
           
           
           <div class="carousel__controls">
-              <label class="carousel__control carousel__control--backward" for="0f"></label>
+              <label class="carousel__control carousel__control--backward" for="0g"></label>
               <label class="carousel__control carousel__control--forward" for="0b"></label>
           </div>
         
@@ -194,11 +196,22 @@
           
           <div class="carousel__controls">
               <label class="carousel__control carousel__control--backward" for="0e"></label>
+              <label class="carousel__control carousel__control--forward" for="0g"></label>
+          </div>
+        
+          
+          
+          
+          
+          <div class="carousel__controls">
+              <label class="carousel__control carousel__control--backward" for="0f"></label>
               <label class="carousel__control carousel__control--forward" for="0a"></label>
           </div>
         
         <div class="carousel__track">
           <ul>
+            
+            <li class="carousel__slide" style="background-image: url('assets/img/image_slider/mgr.jpg');"><a class="carousel__link" href="https://github.com/mofography/mofography" target="_blank" rel="noopener noreferrer" title="Explore Mofography on GitHub" aria-label="Explore Mofography on GitHub"></a></li>
             
             <li class="carousel__slide" style="background-image: url('assets/img/image_slider/poronet.jpg');"><a class="carousel__link" href="https://doi.org/10.1021/acs.jctc.6c00100" target="_blank" rel="noopener noreferrer" title="Read the PoroNet paper in JCTC" aria-label="Read the PoroNet paper in JCTC"></a></li>
             
@@ -227,6 +240,8 @@
               <label class="carousel__indicator" for="0e"></label>
             
               <label class="carousel__indicator" for="0f"></label>
+            
+              <label class="carousel__indicator" for="0g"></label>
             
         </div>
     </div>
@@ -385,6 +400,29 @@
   opacity: 1;
 }
 
+.carousel__activator:nth-of-type(7):checked ~ .carousel__track {
+  -webkit-transform: translateX(-600%);
+          transform: translateX(-600%);
+}
+.carousel__activator:nth-of-type(7):checked ~ .carousel__slide:nth-of-type(7) {
+  transition: opacity 0.5s, -webkit-transform 0.5s;
+  transition: opacity 0.5s, transform 0.5s;
+  transition: opacity 0.5s, transform 0.5s, -webkit-transform 0.5s;
+  top: 0;
+  left: 0;
+  right: 0;
+  opacity: 1;
+  -webkit-transform: scale(1);
+          transform: scale(1);
+}
+.carousel__activator:nth-of-type(7):checked ~ .carousel__controls:nth-of-type(7) {
+  display: block;
+  opacity: 1;
+}
+.carousel__activator:nth-of-type(7):checked ~ .carousel__indicators .carousel__indicator:nth-of-type(7) {
+  opacity: 1;
+}
+
 
 .carousel__control {
   height: 30px;
@@ -484,6 +522,11 @@
           transform: translateX(500%);
 }
 
+.carousel__track .carousel__slide:nth-of-type(7) {
+  -webkit-transform: translateX(600%);
+          transform: translateX(600%);
+}
+
 
 .carousel--scale .carousel__slide {
   -webkit-transform: scale(0);
@@ -537,6 +580,12 @@
 
 .carousel__slide:nth-of-type(6),
 .carousel--thumb .carousel__indicators .carousel__indicator:nth-of-type(6) {
+  background-size: cover;
+  background-position: center;
+}
+
+.carousel__slide:nth-of-type(7),
+.carousel--thumb .carousel__indicators .carousel__indicator:nth-of-type(7) {
   background-size: cover;
   background-position: center;
 }
